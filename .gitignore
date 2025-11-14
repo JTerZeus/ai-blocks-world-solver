@@ -1,0 +1,17 @@
+# Python auto-generated files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+env/
+
+# IDE and editor specific files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+
+# Output files
+*.txt
